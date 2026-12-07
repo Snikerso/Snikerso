@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://drojecki.pro/portfolio"><strong>Portfolio & case studies ↗</strong></a>
+  <a href="https://www.drojecki.pro/portfolio/?lang=en"><strong>Portfolio & case studies ↗</strong></a>
   &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/pawel-drojecki/">LinkedIn</a>
   &nbsp; · &nbsp;
-  <a href="https://drojecki.pro/resume">Résumé</a>
+  <a href="https://www.drojecki.pro/resume/">Résumé</a>
 </p>
 
 ---
@@ -24,12 +24,12 @@ I'm curious about programming, cognitive science and how people learn. My approa
 
 | Project | What I worked on | Stack |
 | :--- | :--- | :--- |
-| **[The Royal Mint](https://drojecki.pro/projekty/royal-mint/)**<br>Enterprise e-commerce · via NoA Ignite | Developing and maintaining shopping interfaces, debugging regressions and improving UI in an existing production codebase. | React · TypeScript · Azure · Auth0 |
-| **[CleanStrategy](https://drojecki.pro/projekty/cleanstrategy/)**<br>My mobile & web product | Household tasks, schedules and shared responsibilities — from product flows to the app and its backend. | React Native · Expo · Nest.js · MongoDB |
-| **[Swarmcheck](https://drojecki.pro/projekty/swarmcheck/)**<br>Argument mapping & fact-checking | Interactive argument graphs, backend endpoints and a custom role-based access control system. | React · Node.js · Express · D3.js |
-| **[Moment Studio](https://drojecki.pro/projekty/moment-studio/)**<br>Fullstack e-commerce | Storefront, product data, Stripe payments and transactional email flows. | React · Nest.js · MongoDB · Stripe · Resend |
+| **[The Royal Mint](https://www.drojecki.pro/projekty/royal-mint/?lang=en)**<br>Enterprise e-commerce · via NoA Ignite | Developing and maintaining shopping interfaces, debugging regressions and improving UI in an existing production codebase. | React · TypeScript · Azure · Auth0 |
+| **[CleanStrategy](https://www.drojecki.pro/projekty/cleanstrategy/?lang=en)**<br>My mobile & web product | Household tasks, schedules and shared responsibilities — from product flows to the app and its backend. | React Native · Expo · Nest.js · MongoDB |
+| **[Swarmcheck](https://www.drojecki.pro/projekty/swarmcheck/?lang=en)**<br>Argument mapping & fact-checking | Interactive argument graphs, backend endpoints and a custom role-based access control system. | React · Node.js · Express · D3.js |
+| **[Moment Studio](https://www.drojecki.pro/projekty/moment-studio/?lang=en)**<br>Fullstack e-commerce | Storefront, product data, Stripe payments and transactional email flows. | React · Nest.js · MongoDB · Stripe · Resend |
 
-**[Explore the full portfolio →](https://drojecki.pro/portfolio)**
+**[Explore the full portfolio →](https://www.drojecki.pro/portfolio/?lang=en)**
 
 ### My toolkit
 
@@ -44,8 +44,8 @@ I'm curious about programming, cognitive science and how people learn. My approa
 
 ### Beyond the browser
 
-- **[Knitting Counter Pro](https://drojecki.pro/projekty/knitting-counter-pro/)** — a Garmin watch app inspired by my girlfriend's easy-to-misplace row counter. Projects, rounds, daily goals and streaks, stored locally on the watch.
-- **[Juli Jogi](https://drojecki.pro/projekty/juli-jogi/)** — a yoga platform in development, with a Next.js frontend, Nest.js backend, video lessons and a practice journal.
+- **[Knitting Counter Pro](https://www.drojecki.pro/projekty/knitting-counter-pro/?lang=en)** — a Garmin watch app inspired by my girlfriend's easy-to-misplace row counter. Projects, rounds, daily goals and streaks, stored locally on the watch.
+- **[Juli Jogi](https://www.drojecki.pro/projekty/juli-jogi/?lang=en)** — a yoga platform in development, with a Next.js frontend, Nest.js backend, video lessons and a practice journal.
 - **Teaching & mentoring** — I taught programming at Will Code Academy, helping beginners understand frontend development through practical work.
 
 ---
